@@ -1,5 +1,6 @@
-npm install
-.env
+- npm install
+- .env
+*---------
 DB_USER=tu_usuario
 DB_PASSWORD=tu_password
 DB_HOST=localhost
